@@ -1,0 +1,65 @@
+<html>
+<head>
+   <title>Мої друзі</title>
+   <meta charset="UTF-8">
+   <style>
+      body {
+         font-family:'Times New Roman', Times, serif;
+         margin: 0;
+         padding: 0;
+         text-align: center;
+         background: url("стрілки.png") no-repeat center center fixed;
+         background-size: cover;
+      }
+      .map {
+         margin-top: 200px;
+         position: relative;
+         display: inline-block;
+      }
+      .map img {
+         border: 6px solid #4a90e2;
+         border-radius: 12px;
+         box-shadow: 0 0 25px rgba(0, 128, 255, 0.7);
+         width: 480px;
+         height: auto;
+         display: block;
+         margin: 0 auto;
+      }
+      area:hover {
+         outline: 3px solid rgba(0,128,255,0.8);
+         cursor: pointer;
+      }
+      .title {
+         position: absolute;
+         top: -70px;
+         left: 50%;
+         transform: translateX(-50%);
+         font-size: 32px;
+         font-weight: bold;
+         color: #2e2e2e;
+         text-shadow: 0 0 15px rgba(0,128,255,0.9), 0 0 25px rgba(0,128,255,0.7);
+      }
+   </style>
+</head>
+<body>
+<div class="map">
+   <div class="title">Мої друзі</div>
+   <img src="c:\Users\diana\Downloads\Telegram Desktop\photo_2026-04-26_21-53-22.jpg" 
+        usemap="#friendsmap" alt="Фото друзів">
+   <map name="friendsmap">
+      <area shape="rect" coords="40,200,160,420" 
+            href="C:\Users\diana\OneDrive\Робочий стіл\WEB\Lab №9\9 (4.1).html" alt="Аня" title="Аня — гарна, весела, цікава, смішна. Проживає у Кракові.">
+      <area shape="circle" coords="100,180,50" 
+            href="C:\Users\diana\OneDrive\Робочий стіл\WEB\Lab №9\9 (4.1).html" alt="Аня" title="Аня — гарна, весела, цікава, смішна. Проживає у Кракові.">
+      <area shape="rect" coords="320,200,440,420" 
+            href="C:\Users\diana\OneDrive\Робочий стіл\WEB\Lab №9\9 (4.2).html" alt="Софія" title="Софія — емоційна і непередбачувана. Проживає у Диканьці.">
+      <area shape="circle" coords="380,180,50" 
+            href="C:\Users\diana\OneDrive\Робочий стіл\WEB\Lab №9\9 (4.2).html" alt="Софія" title="Софія — емоційна і непередбачувана. Проживає у Диканьці.">
+      <area shape="rect" coords="170,200,310,420" 
+            alt="Я" title="Це я :)">
+      <area shape="circle" coords="240,180,55" 
+            alt="Я" title="Це я :)">
+   </map>
+</div>
+</body>
+</html>

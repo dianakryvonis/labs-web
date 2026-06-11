@@ -1,0 +1,153 @@
+<html>
+<head>
+    <title>10-11 (3)</title>
+   <meta charset="UTF-8">
+   <style>
+      body {
+         font-family: 'Segoe UI', sans-serif;
+         background: linear-gradient(180deg, #e0f7fa, #ffffff, #ffe0b2);
+         background-repeat: no-repeat;
+         background-attachment: fixed;
+         background-size: cover;
+         margin: 0;
+         padding: 40px;
+         color: #333;
+      }
+      h2 {
+         text-align: center;
+         font-size: 28px;
+         font-weight: 700;
+         color: #00695c;
+         margin-bottom: 30px;
+         background-color: rgba(255,255,255,0.85);
+         border-radius: 12px;
+         padding: 12px 0;
+         box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      }
+      form {
+         width: 65%;
+         margin: 0 auto;
+         background: rgba(255,255,255,0.95);
+         padding: 25px;
+         border-radius: 16px;
+         box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      }
+      label {
+         display: block;
+         margin-top: 15px;
+         font-weight: 600;
+         color: #00695c;
+      }
+      input[type="text"], select, textarea {
+         width: 100%;
+         padding: 10px;
+         margin-top: 6px;
+         border: 1px solid #ccc;
+         border-radius: 8px;
+         font-size: 14px;
+         background: #fafafa;
+         transition: 0.3s;
+         color: #333;
+      }
+      input[type="text"]:focus, textarea:focus, select:focus {
+         border-color: #ff7043;
+         box-shadow: 0 0 10px rgba(255,112,67,0.6);
+         outline: none;
+         background: #ffffff;
+      }
+      textarea {
+         resize: vertical;
+         min-height: 80px;
+      }
+      input[type="radio"], input[type="checkbox"] {
+         accent-color: #00695c;
+         box-shadow: none;
+         outline: none;
+      }
+      .checkbox-group, .radio-group {
+         margin-top: 10px;
+      }
+      .checkbox-group label, .radio-group label {
+         display: inline-block;
+         margin-right: 20px;
+         font-weight: normal;
+         color: #333;
+      }
+      .buttons {
+         text-align: center;
+         margin-top: 25px;
+      }
+      .buttons input {
+         margin: 10px;
+         padding: 12px 28px;
+         border-radius: 8px;
+         border: none;
+         background-color: #00695c;
+         color: #fff;
+         font-weight: bold;
+         cursor: pointer;
+         box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+         transition: 0.3s;
+      }
+      .buttons input:hover {
+         transform: scale(1.05);
+         background-color: #ff7043;
+      }
+      .message {
+         text-align: center;
+         font-size: 22px;
+         color: #00695c;
+         margin-top: 40px;
+         font-weight: 600;
+         animation: fadeIn 1s ease-in-out;
+      }
+      @keyframes fadeIn {
+         from {opacity: 0; transform: translateY(-20px);}
+         to {opacity: 1; transform: translateY(0);}
+      }
+   </style>
+</head>
+<body>
+<h2>Завдання до лабораторної роботи №11 (3)</h2>
+<div id="formBlock">
+   <form id="orderForm">
+      <label for="account">Номер банківського рахунку:</label>
+      <input type="text" id="account" name="account">
+      <label for="userId">Особистий номер користувача:</label>
+      <input type="text" id="userId" name="userId">
+      <label for="products">Виберіть товари:</label>
+      <select id="products" name="products" multiple>
+         <option value="notebook">Ноутбук</option>
+         <option value="phone">Смартфон</option>
+         <option value="tablet">Планшет</option>
+         <option value="headphones">Навушники</option>
+         <option value="watch">Смарт-годинник</option>
+      </select>
+      <label for="comments">Коментарі користувача:</label>
+      <textarea id="comments" name="comments"></textarea>
+      <label>Вид оплати:</label>
+      <div class="radio-group">
+         <label><input type="radio" name="payment" value="cash"> Готівковий</label>
+         <label><input type="radio" name="payment" value="noncash"> Безготівковий</label>
+      </div>
+      <label>Додаткова інформація:</label>
+      <div class="checkbox-group">
+         <label><input type="checkbox" name="extra" value="balance"> Дані про залишки на рахунку</label>
+         <label><input type="checkbox" name="extra" value="payments"> Список останніх виплат по рахунку</label>
+      </div>
+      <div class="buttons">
+         <input type="reset" value="Очистити форму">
+         <input type="submit" value="Надіслати замовлення">
+      </div>
+   </form>
+</div>
+<script>
+   document.getElementById("orderForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("formBlock").innerHTML =
+         '<div class="message">Ваша форма прийнята до обробки. Дякуємо за увагу.</div>';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+   });
+</script>
+</body>
+</html>

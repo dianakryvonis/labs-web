@@ -1,0 +1,158 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>17</title>
+<style>
+body {
+  margin:0;
+  font-family:'Montserrat',sans-serif;
+  background:linear-gradient(180deg,#fff8e1,#ffe0f7);
+  color:#333;
+  padding:40px;
+}
+h1 {
+  text-align:center;
+  color:#ad1457;
+  margin-bottom:30px;
+}
+h2 {
+  color:#6a1b9a;
+  margin-top:40px;
+  border-bottom:2px solid #ba68c8;
+  padding-bottom:5px;
+}
+.example {
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.15);
+  padding:25px;
+  margin:25px 0;
+}
+.code {
+  background:#f3e5f5;
+  border-radius:8px;
+  padding:15px;
+  font-family:'Courier New',monospace;
+  font-size:14px;
+  color:#4a148c;
+  overflow-x:auto;
+}
+.result {
+  margin-top:15px;
+  padding:15px;
+  border-radius:8px;
+  text-align:center;
+  font-weight:500;
+}
+footer {
+  text-align:center;
+  margin-top:50px;
+}
+footer button {
+  background:#6a1b9a;
+  color:#fff;
+  border:none;
+  padding:12px 24px;
+  border-radius:8px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+footer button:hover {
+  background:#d81b60;
+}
+p {
+  line-height:1.6;
+  text-align:justify;
+}
+</style>
+</head>
+<body>
+<h1>Лабораторна робота №17</h1>
+<h2>Приклад 1 — Фоновий колір документа</h2>
+<div class="example">
+<div class="code">
+body { background-color:#f8bbd0; }<br>
+.fon_text { background-color:#ad1457; color:white; font-size:14pt; }
+</div>
+<div class="result" style="background:#ad1457; color:white;">
+Тут ми бачимо приклад використання кольору як фону для тексту.
+</div>
+<p>Фон задається через <b>background-color</b>. Це дозволяє створювати контрастні блоки та виділяти важливу інформацію.</p>
+</div>
+<h2>Приклад 2 — Фон у вигляді зображення</h2>
+<div class="example">
+<div class="code">
+body { background-image:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg'); }
+</div>
+<div class="result" style="background:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg') center/cover no-repeat; height:300px;">
+Фон заповнює весь блок і відображає фото повністю.
+</div>
+<p>Використання зображення як фону робить сторінку більш естетичною та привабливою.</p>
+</div>
+<h2>Приклад 3 — Повторення фону</h2>
+<div class="example">
+<div class="code">
+body { background-image:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg'); background-repeat:repeat; }
+</div>
+<div class="result" style="background:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg') repeat center/contain; height:300px;">
+Фон повторюється по всій площині.
+</div>
+<p>Цей прийом використовується для створення текстур або візерунків.</p>
+</div>
+<h2>Приклад 4 — Вертикальне повторення</h2>
+<div class="example">
+<div class="code">
+body { background-image:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg'); background-repeat:repeat-y; }
+</div>
+<div class="result" style="background:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg') repeat-y center/contain; height:300px;">
+Фон повторюється лише вертикально.
+</div>
+<p>Це зручно для декоративних смуг або вертикальних елементів.</p>
+</div>
+<h2>Приклад 5 — Горизонтальне повторення</h2>
+<div class="example">
+<div class="code">
+body { background-image:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg'); background-repeat:repeat-x; }
+</div>
+<div class="result" style="background:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg') repeat-x center/contain; height:300px;">
+Фон повторюється лише горизонтально.
+</div>
+<p>Використовується для створення банерів або декоративних ліній.</p>
+</div>
+<h2>Приклад 6 — Без повторення</h2>
+<div class="example">
+<div class="code">
+body { background-image:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg'); background-repeat:no-repeat; }
+</div>
+<div class="result" style="background:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg') no-repeat center/cover; height:300px;">
+Фон відображається лише один раз у повному форматі.
+</div>
+<p>Атрибут <b>no-repeat</b> залишає лише одне зображення.</p>
+</div>
+<h2>Приклад 7 — Позиціонування фону</h2>
+<div class="example">
+<div class="code">
+body { background-image:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg'); background-repeat:no-repeat; background-position:center 80px; }
+</div>
+<div class="result" style="background:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg') no-repeat center/cover; height:300px;">
+Фон позиціонується у центрі та відображається повністю.
+</div>
+<p>Атрибут <b>background-position</b> дозволяє задавати точне положення фону.</p>
+</div>
+<h2>Приклад 8 — Фіксований фон</h2>
+<div class="example">
+<div class="code">
+body { background-color:#f3e5f5; }<br>
+.fon_scroll { background-image:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg'); background-repeat:no-repeat; background-attachment:fixed; background-position:center; background-size:cover; }
+</div>
+<div class="result" style="background:url('https://i.artfile.ru/3840x2160_1676504_[www.ArtFile.ru].jpg') no-repeat fixed center/cover; height:300px;">
+Фон залишається нерухомим при прокручуванні сторінки.
+</div>
+<p>Атрибут <b>background-attachment:fixed</b> створює ефект паралаксу — фон залишається нерухомим, а контент рухається поверх нього.</p>
+</div>
+<footer>
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})">У початок сторінки</button>
+</footer>
+</body>
+</html>

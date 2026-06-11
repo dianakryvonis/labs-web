@@ -1,0 +1,131 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>13 (3)</title>
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 100%);
+  color: #000;
+  line-height: 1.8;
+}
+h1 {
+  text-align: center;
+  font-size: 35pt;
+  font-weight: bold;
+  color: #4a0000;
+  margin: 40px 0;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.nav {
+  background-color: #222;
+  border-top: 3px solid #4a0000;
+  border-bottom: 3px solid #4a0000;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.nav h2 {
+  color: #c0c0c0;
+  font-size: 20pt;
+  margin-bottom: 15px;
+}
+.nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.nav li {
+  display: inline-block;
+  margin: 0 20px;
+}
+.nav a {
+  color: #dcdcdc;
+  font-size: 16pt;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.nav a:hover {
+  color: #c0c0c0;
+}
+h2 {
+  font-size: 20pt;
+  font-weight: bold;
+  color: #3d0066;
+  text-align: center;
+  margin-top: 40px;
+  letter-spacing: 1px;
+}
+p {
+  font-size: 14pt;
+  font-style: italic;
+  color: #000;
+  text-align: justify;
+  text-indent: 2%;
+  margin: 20px auto;
+  max-width: 900px;
+  background-color: #c0c0c0;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+.back {
+  text-align: center;
+  margin-top: 15px;
+}
+.back a {
+  color: #c0c0c0;
+  text-decoration: none;
+  font-weight: bold;
+}
+.back a:hover {
+  text-decoration: underline;
+}
+.section {
+  transition: background-color 1s ease;
+  scroll-margin-top:
+}
+.section.highlight {
+  background-color: rgba(74,0,0,0.25);
+}
+</style>
+<script>
+function highlightSection(id) {
+  const section = document.getElementById(id);
+  section.classList.add("highlight");
+  section.scrollIntoView({behavior: "smooth", block: "center"});
+  setTimeout(() => {
+    section.classList.remove("highlight");
+  }, 1500);
+}
+</script>
+</head>
+<body>
+<h1 id="top">Багаторічні садові квіти</h1>
+<div class="nav">
+  <h2>Зміст</h2>
+  <ul>
+    <li><a href="#rose" onclick="highlightSection('rose')">Троянда</a></li>
+    <li><a href="#peony" onclick="highlightSection('peony')">Півонія</a></li>
+    <li><a href="#lily" onclick="highlightSection('lily')">Лілія</a></li>
+  </ul>
+</div>
+<div class="section" id="rose">
+  <h2>Троянда</h2>
+  <p>Троянди — це класика садового мистецтва. Вони відомі своїм ароматом та різноманіттям кольорів. Багаторічні кущі троянд прикрашають сади протягом багатьох років.</p>
+  <div class="back"><a href="#top">Повернутися до початку</a></div>
+</div>
+<div class="section" id="peony">
+  <h2>Півонія</h2>
+  <p>Півонії — розкішні квіти з великими бутонами, які розкриваються навесні. Вони невибагливі у догляді та можуть рости на одному місці десятки років.</p>
+  <div class="back"><a href="#top">Повернутися до початку</a></div>
+</div>
+<div class="section" id="lily">
+  <h2>Лілія</h2>
+  <p>Лілії — елегантні квіти з витонченими пелюстками. Вони символізують чистоту та красу, а їхні сорти різняться за кольором і формою.</p>
+  <div class="back"><a href="#top">Повернутися до початку</a></div>
+</div>
+</body>
+</html>

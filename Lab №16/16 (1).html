@@ -1,0 +1,153 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>16</title>
+<style>
+body {
+  margin:0;
+  min-height:100vh;
+  background:linear-gradient(180deg,#fdfcfb,#e0f7fa);
+  font-family:'Montserrat',sans-serif;
+  padding:40px;
+  scroll-behavior:smooth;
+  color:#333;
+}
+header {
+  text-align:center;
+  padding:25px;
+  font-size:28px;
+  font-weight:600;
+  color:#fff;
+  background:#00796b;
+  border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.25);
+  margin-bottom:30px;
+}
+h2 {
+  color:#004d40;
+  margin:20px 0;
+}
+dl {
+  width:70%;
+  background:#ffffff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.15);
+  margin-bottom:40px;
+}
+dt {font-size:18px; margin-top:15px;}
+dt a {
+  color:#00796b; text-decoration:none; transition:color 0.3s;
+}
+dt a:hover {color:#d32f2f;}
+dd {font-size:14px; color:#555; margin-left:20px;}
+.link-images {
+  display:flex;
+  flex-wrap:wrap;
+  gap:25px;
+  justify-content:center;
+  margin-bottom:40px;
+}
+.link-images a img {
+  width:90px; height:90px;
+  border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.2);
+  transition:transform 0.3s, box-shadow 0.3s;
+  object-fit:contain;
+  background:#fff;
+  padding:10px;
+}
+.link-images a img:hover {
+  transform:scale(1.1);
+  box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+nav {
+  background:#004d40; padding:15px; border-radius:12px;
+  margin:20px 0;
+}
+nav a {
+  color:#fff; text-decoration:none; margin:0 15px;
+  font-weight:500; transition:color 0.3s;
+}
+nav a:hover {color:#ffccbc;}
+.section {
+  min-height:50vh;
+  display:flex; flex-direction:column;
+  justify-content:center; align-items:center;
+  border-radius:12px; margin:30px 0;
+  background:#ffffff; box-shadow:0 6px 15px rgba(0,0,0,0.15);
+  text-align:center;
+  padding:25px;
+}
+.section h3 {margin-bottom:15px; color:#00796b;}
+.section p {width:80%; color:#444; line-height:1.6;}
+.spacer {height:300px;}
+footer {
+  margin-top:40px; padding:20px;
+  text-align:center;
+}
+footer button {
+  background:#00796b; border:none;
+  padding:12px 24px;
+  border-radius:8px;
+  font-weight:600;
+  color:#fff;
+  cursor:pointer;
+  transition:all 0.3s;
+}
+footer button:hover {
+  background:#d32f2f;
+}
+</style>
+</head>
+<body>
+<header id="top">Лабораторна робота №8 — Мої гіперпосилання</header>
+<h2>Основні посилання:</h2>
+<dl>
+  <dt><a href="http://www.gmail.com/" target="_blank">Gmail</a></dt>
+  <dd>Поштова служба для електронних листів.</dd>
+  <dt><a href="https://www.google.ua/" target="_blank">Google</a></dt>
+  <dd>Пошукова система для інформації.</dd>
+  <dt><a href="https://www.youtube.com/" target="_blank">YouTube</a></dt>
+  <dd>Відео-сервіс для перегляду та завантаження відео.</dd>
+  <dt><a href="https://www.facebook.com/" target="_blank">Facebook</a></dt>
+  <dd>Соціальна мережа для спілкування та новин.</dd>
+  <dt><a href="https://www.instagram.com/" target="_blank">Instagram</a></dt>
+  <dd>Платформа для фото та відео.</dd>
+  <dt><a href="https://www.wikipedia.org/" target="_blank">Wikipedia</a></dt>
+  <dd>Онлайн-енциклопедія з відкритим доступом.</dd>
+</dl>
+<h2>Посилання‑зображення:</h2>
+<div class="link-images">
+  <a href="http://www.gmail.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" alt="Gmail"></a>
+  <a href="https://www.google.ua/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google"></a>
+  <a href="https://www.youtube.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png" alt="YouTube"></a>
+  <a href="https://www.facebook.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook"></a>
+  <a href="https://www.instagram.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram"></a>
+  <a href="https://www.wikipedia.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" alt="Wikipedia"></a>
+</div>
+<h2>Навігаційне меню:</h2>
+<nav>
+  <a href="#part1">Gmail та Google</a>
+  <a href="#part2">YouTube, Facebook, Instagram, Wikipedia</a>
+  <a href="#top">Вгору</a>
+</nav>
+<h2>Якірні посилання:</h2>
+<div id="part1" class="section">
+  <h3>Секція 1 — Gmail та Google</h3>
+  <p><b>Gmail</b> — поштовий сервіс від Google для роботи з електронними листами.<br>
+     <b>Google</b> — пошукова система, що допомагає знаходити інформацію в інтернеті.</p>
+</div>
+<div id="part2" class="section">
+  <h3>Секція 2 — YouTube, Facebook, Instagram, Wikipedia</h3>
+  <p><b>YouTube</b> — відео-платформа для перегляду та публікації відео.<br>
+     <b>Facebook</b> — соціальна мережа для спілкування та новин.<br>
+     <b>Instagram</b> — сервіс для фото та відео з акцентом на візуальний контент.<br>
+     <b>Wikipedia</b> — онлайн-енциклопедія, де користувачі можуть редагувати та додавати статті.</p>
+</div>
+<div class="spacer"></div>
+<footer>
+  <button onclick="window.scrollTo({top:0,behavior:'smooth'})">У початок сторінки</button>
+</footer>
+</body>
+</html>

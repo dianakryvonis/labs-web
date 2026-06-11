@@ -1,0 +1,215 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новини</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body style="background:#fdfdfd; font-family:'Segoe UI', sans-serif;">
+<nav class="navbar navbar-dark" style="background-color:#004080;">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="https://nupp.edu.ua/uploads/files/0/main/nupp_logo.webp" 
+           alt="Логотип університету" width="55" height="55" class="me-2">
+      <span style="color:#ffcc00; font-weight:600;">
+        Національний університет "Полтавська політехніка імені Юрія Кондратюка"
+      </span>
+    </a>
+    <button class="btn btn-warning fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+      aria-expanded="false" aria-controls="mainMenu">
+      Меню
+    </button>
+  </div>
+</nav>
+<div class="menu-divider"></div>
+<div class="collapse" id="mainMenu">
+  <div class="menu-bg p-3">
+    <ul class="nav flex-column text-center">
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="index.html">Головна</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="about.html">Про університет</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="news.html">Новини університету</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="students.html">Студентське життя</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="info.html">Офіційна інформація</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="institutes.html">Навчально‑наукові інститути та факультети</a></li>
+      <li class="nav-item"><a class="nav-link fw-semibold menu-link" href="contacts.html">Контакти</a></li>
+    </ul>
+  </div>
+</div>
+<section class="text-center text-white p-5" style="background: linear-gradient(135deg,#283c86,#45a247);">
+  <h1 class="fw-bold display-4 mb-3">Новини університету</h1>
+  <div class="d-inline-block mb-3" style="height:4px; width:120px; background:#ffcc00;"></div>
+  <p class="lead">Актуальні події, досягнення та життя студентів</p>
+</section>
+<main class="container my-5">
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/8.jpg" class="card-img-top" alt="День відкритих дверей">
+        <div class="card-body">
+          <h5 class="card-title text-primary">День відкритих дверей</h5>
+          <p class="card-text">Університет гостинно відкрив свої двері для абітурієнтів.</p>
+          <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#news1">Читати далі</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/9.jpg" class="card-img-top" alt="Наукова конференція">
+        <div class="card-body">
+          <h5 class="card-title text-success">Наукова конференція</h5>
+          <p class="card-text">Міжнародна конференція з участю студентів та викладачів.</p>
+          <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#news2">Читати далі</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/10.jpg" class="card-img-top" alt="Спортивні змагання">
+        <div class="card-body">
+          <h5 class="card-title text-danger">Спортивні змагання</h5>
+          <p class="card-text">Команда університету виборола призові місця.</p>
+          <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#news3">Читати далі</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/11.jpg" class="card-img-top" alt="Випускники 2025">
+        <div class="card-body">
+          <h5 class="card-title text-info">Випускники 2025</h5>
+          <p class="card-text">Університет урочисто провів церемонію випуску студентів.</p>
+          <button class="btn btn-outline-info" data-bs-toggle="modal" data-bs-target="#news4">Читати далі</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/12.jpg" class="card-img-top" alt="Міжнародна співпраця">
+        <div class="card-body">
+          <h5 class="card-title text-warning">Міжнародна співпраця</h5>
+          <p class="card-text">НУПП підписав угоду з університетом у Німеччині.</p>
+          <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#news5">Читати далі</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/13.jpg" class="card-img-top" alt="Волонтерські проєкти">
+        <div class="card-body">
+          <h5 class="card-title text-secondary">Волонтерські проєкти</h5>
+          <p class="card-text">Студенти активно долучаються до соціальних ініціатив.</p>
+          <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#news6">Читати далі</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<div class="modal fade" id="news1" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title">День відкритих дверей</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/8.jpg" class="img-fluid rounded mb-3" alt="День відкритих дверей">
+        <p>Університет провів традиційний День відкритих дверей, де абітурієнти та їхні батьки змогли ознайомитися з освітніми програмами, поспілкуватися з викладачами та студентами, а також відвідати лабораторії та аудиторії.</p>
+        <p>Захід став чудовою нагодою для майбутніх студентів відчути атмосферу університетського життя та отримати відповіді на всі запитання щодо вступу.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="news2" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title">Наукова конференція</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/9.jpg" class="img-fluid rounded mb-3" alt="Наукова конференція">
+        <p>Університет організував міжнародну конференцію, де студенти та викладачі представили результати своїх досліджень у галузі інженерії, економіки та гуманітарних наук.</p>
+        <p>Учасники конференції мали змогу обмінятися досвідом, налагодити співпрацю з колегами з інших країн та отримати нові знання для розвитку науки в Україні.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="news3" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-danger text-white">
+        <h5 class="modal-title">Спортивні змагання</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/10.jpg" class="img-fluid rounded mb-3" alt="Спортивні змагання">
+        <p>Команда університету взяла участь у всеукраїнських спортивних змаганнях та виборола призові місця у кількох дисциплінах.</p>
+        <p>Студенти продемонстрували високий рівень підготовки, командний дух та прагнення до перемоги, що стало гордістю для всього університету.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="news4" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-info text-white">
+        <h5 class="modal-title">Випускники 2025</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/11.jpg" class="img-fluid rounded mb-3" alt="Випускники 2025">
+        <p>30 січня у Полтавській політехніці відбулися урочистості з нагоди вручення дипломів магістрів. Цьогоріч випускниками другого рівня вищої освіти університету стали 709 здобувачів освіти, із-поміж яких 141 магістр отримав диплом із відзнакою.</p>
+        <p>З вітальними словами до випускників звернулися президент Володимир ОНИЩЕНКО та ректор Олена ФІЛОНИЧ, а також почесний гість — народний депутат України Андрій БОБЛЯХ.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="news5" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-warning text-white">
+        <h5 class="modal-title">Міжнародна співпраця</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/12.jpg" class="img-fluid rounded mb-3" alt="Міжнародна співпраця">
+        <p>НУПП підписав угоду про співпрацю з університетом у Німеччині. Це відкриває нові можливості для студентів та викладачів у сфері академічних обмінів та спільних досліджень.</p>
+        <p>Угода передбачає стажування, спільні наукові проєкти та культурні програми, що сприятиме інтеграції української освіти у європейський простір.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="news6" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-secondary text-white">
+        <h5 class="modal-title">Волонтерські проєкти</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/13.jpg" class="img-fluid rounded mb-3" alt="Волонтерські проєкти">
+        <p>Студенти університету активно долучаються до волонтерських ініціатив: допомога дитячим будинкам, екологічні акції, підтримка літніх людей.</p>
+        <p>Такі проєкти формують у молоді почуття відповідальності та громадянської свідомості, а також сприяють розвитку соціальної активності.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="bg-dark text-white text-center p-4 mt-5">
+  <p>&copy; 2026 Національний університет "Полтавська політехніка імені Юрія Кондратюка"</p>
+  <div class="social-icons mt-3">
+    <a href="https://www.facebook.com/poltava.polytechnic.edu" target="_blank" class="social-link me-3">
+      <i class="fab fa-facebook fa-2x"></i>
+    </a>
+    <a href="https://www.instagram.com/poltava_polytechnic/" target="_blank" class="social-link me-3">
+      <i class="fab fa-instagram fa-2x"></i>
+    </a>
+    <a href="https://www.youtube.com/channel/UCoNxvmDb-4fb1gjBZ1AEknA" target="_blank" class="social-link">
+      <i class="fab fa-youtube fa-2x"></i>
+    </a>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

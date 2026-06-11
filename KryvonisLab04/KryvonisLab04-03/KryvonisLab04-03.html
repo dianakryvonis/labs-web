@@ -1,0 +1,66 @@
+<html>
+<head>
+    <title>Рух фото</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            background-color: #d7ecfe;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .vert-row {
+            height: 160px;
+            width: 100%;
+            margin: 20px 0;
+            padding: 10px;
+            border-radius: 12px;
+            overflow: hidden;
+            white-space: nowrap;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .bg1 { background-color: #ffc977; }
+        .bg2 { background-color: #84ff88; }
+        .bg3 { background-color: #75c1ff; }
+        .bg4 { background-color: #a16fff; }
+        .bg5 { background-color: #ff77a6; }
+
+        marquee {
+            font-size: 30px;
+            font-weight: bold;
+        }
+        img {
+            width: 200px;
+            height: 150px;
+            margin: 0 550px;
+            border-radius: 10px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <div class="vert-row bg1">
+        <marquee direction="up" behavior="alternate" height="160">
+         <img src="pic1.jpg" alt="фото1">
+        </marquee>
+    </div>
+    <div class="vert-row bg2">
+        <marquee direction="up" behavior="scroll" height="150">
+         <img src="pic2.jpg" alt="фото2">
+        </marquee>
+    </div>
+    <div class="vert-row bg3">
+        <marquee direction="down" behavior="baner" height="150">
+         <img src="pic3.jpg" alt="фото3">
+        </marquee>
+    </div>
+    <div class="vert-row bg4">
+     <marquee direction="up" scrolldelay="200" scrollamount="3" height="150">
+         <img src="pic4.jpg" alt="фото4">
+     </marquee>
+    </div>
+    <div class="vert-row bg5">
+        <marquee direction="up" scrolldelay="10" scrollamount="15" height="150">
+         <img src="pic5.jpg" alt="фото5">
+        </marquee>
+    </div>
+</body>
+</html>

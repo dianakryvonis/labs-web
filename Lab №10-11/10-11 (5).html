@@ -1,0 +1,214 @@
+<html>
+<head>
+   <title>10-11 (5)</title>
+   <meta charset="UTF-8">
+   <style>
+      body {
+         font-family: 'Poppins', sans-serif;
+         background: radial-gradient(circle at top left, #0f0f0f, #1a1a1a, #000000);
+         margin: 0;
+         padding: 40px;
+         color: #e0e0e0;
+      }
+      h2 {
+         text-align: center;
+         font-size: 32px;
+         font-weight: 700;
+         color: #00e5ff;
+         margin-bottom: 30px;
+         background: rgba(255,255,255,0.05);
+         border: 2px solid #00e5ff;
+         border-radius: 16px;
+         padding: 16px 0;
+         box-shadow: 0 0 25px rgba(0,229,255,0.8);
+         text-transform: uppercase;
+         letter-spacing: 2px;
+      }
+      h3 {
+         text-align: center;
+         font-size: 26px;
+         font-weight: 600;
+         color: #ffffff;
+         margin-bottom: 20px;
+         text-shadow: 0 0 12px rgba(0,229,255,0.7);
+      }
+      form {
+         width: 70%;
+         margin: 0 auto;
+         background: rgba(255,255,255,0.05);
+         backdrop-filter: blur(12px);
+         padding: 30px;
+         border-radius: 20px;
+         box-shadow: 0 0 40px rgba(0,229,255,0.3);
+      }
+      label {
+         display: block;
+         margin-top: 15px;
+         font-weight: 600;
+         color: #00e5ff;
+      }
+      input, select, textarea {
+         width: 100%;
+         padding: 12px;
+         margin-top: 6px;
+         border: 1px solid #00e5ff;
+         border-radius: 10px;
+         font-size: 15px;
+         background: rgba(255,255,255,0.1);
+         transition: 0.3s;
+         color: #ffffff;
+      }
+      input:focus, textarea:focus, select:focus {
+         border-color: #ff4081;
+         box-shadow: 0 0 15px rgba(255,64,129,0.8);
+         outline: none;
+         background: rgba(255,255,255,0.2);
+      }
+      textarea {
+         resize: vertical;
+         min-height: 100px;
+      }
+      input[type="radio"], input[type="checkbox"] {
+         accent-color: initial;
+      }
+      .checkbox-group, .radio-group {
+         margin-top: 10px;
+      }
+      .checkbox-group label, .radio-group label {
+         display: inline-block;
+         margin-right: 20px;
+         font-weight: normal;
+         color: #e0e0e0;
+      }
+      .buttons {
+         text-align: center;
+         margin-top: 25px;
+      }
+      .buttons input {
+         margin: 12px;
+         padding: 14px 32px;
+         border-radius: 30px;
+         border: 2px solid #00e5ff;
+         background: #111111;
+         color: #00e5ff;
+         font-weight: bold;
+         cursor: pointer;
+         box-shadow: 0 0 12px rgba(0,229,255,0.4);
+         transition: 0.3s;
+      }
+      .buttons input:hover {
+         background: #00e5ff;
+         color: #000000;
+         box-shadow: 0 0 20px rgba(0,229,255,0.8);
+         transform: scale(1.05);
+      }
+      .message {
+         text-align: center;
+         font-size: 24px;
+         color: #00e5ff;
+         margin-top: 40px;
+         font-weight: 600;
+         animation: fadeIn 1s ease-in-out;
+         text-shadow: 0 0 15px rgba(0,229,255,0.8);
+      }
+      @keyframes fadeIn {
+         from {opacity: 0; transform: translateY(-20px);}
+         to {opacity: 1; transform: translateY(0);}
+      }
+      select {
+         background: rgba(28,28,28,0.95);
+         color: #ffffff;
+         border: 1px solid #00e5ff;
+      }
+      option {
+         background: rgba(28,28,28,0.95);
+         color: #ffffff;
+      }
+   </style>
+</head>
+<body>
+<h2>Завдання до лабораторної роботи №11 (5)</h2>
+<div id="formBlock">
+   <h3 id="formTitle">Анкета</h3>
+   <form id="myForm">
+      <label for="password">Пароль:</label>
+      <input type="password" id="password" name="password">
+      <label for="surname">Прізвище:</label>
+      <input type="text" id="surname" name="surname">
+      <label for="name">Ім’я:</label>
+      <input type="text" id="name" name="name">
+      <label for="patronymic">По-батькові:</label>
+      <input type="text" id="patronymic" name="patronymic">
+      <label for="country">Держава проживання:</label>
+      <select id="country" name="country">
+         <option>Україна</option>
+         <option>Польща</option>
+         <option>Німеччина</option>
+         <option>Франція</option>
+         <option>Італія</option>
+         <option>Іспанія</option>
+         <option>США</option>
+         <option>Канада</option>
+         <option>Велика Британія</option>
+         <option>Японія</option>
+      </select>
+      <label for="postcode">Поштовий індекс (5 символів):</label>
+      <input type="text" id="postcode" name="postcode" maxlength="5">
+      <label>Місце проживання:</label>
+      <div class="radio-group">
+         <label><input type="radio" name="residence" value="Київ"> Київ</label>
+         <label><input type="radio" name="residence" value="Харків"> Харків</label>
+         <label><input type="radio" name="residence" value="Львів"> Львів</label>
+         <label><input type="radio" name="residence" value="Одеса"> Одеса</label>
+         <label><input type="radio" name="residence" value="Дніпро"> Дніпро</label>
+         <label><input type="radio" name="residence" value="Полтава"> Полтава</label>
+         <label><input type="radio" name="residence" value="Чернігів"> Чернігів</label>
+         <label><input type="radio" name="residence" value="Житомир"> Житомир</label>
+         <label><input type="radio" name="residence" value="Суми"> Суми</label>
+         <label><input type="radio" name="residence" value="Інше"> Інше</label>
+      </div>
+      <label for="street">Вулиця:</label>
+      <input type="text" id="street" name="street">
+      <label for="house">Будинок:</label>
+      <input type="text" id="house" name="house">
+      <label for="email">Електронна адреса:</label>
+      <input type="email" id="email" name="email">
+      <label>Ваші захоплення:</label>
+      <div class="checkbox-group">
+         <label><input type="checkbox" name="hobby" value="спорт"> Спорт</label>
+         <label><input type="checkbox" name="hobby" value="музика"> Музика</label>
+         <label><input type="checkbox" name="hobby" value="читання"> Читання</label>
+         <label><input type="checkbox" name="hobby" value="подорожі"> Подорожі</label>
+         <label><input type="checkbox" name="hobby" value="кіно"> Кіно</label>
+         <label><input type="checkbox" name="hobby" value="танці"> Танці</label>
+         <label><input type="checkbox" name="hobby" value="малювання"> Малювання</label>
+         <label><input type="checkbox" name="hobby" value="фотографія"> Фотографія</label>
+         <label><input type="checkbox" name="hobby" value="куховарство"> Куховарство</label>
+         <label><input type="checkbox" name="hobby" value="ігри"> Ігри</label>
+      </div>
+      <label>Якими мовами володієте:</label>
+      <div class="checkbox-group">
+         <label><input type="checkbox" name="language" value="українська"> Українська</label>
+         <label><input type="checkbox" name="language" value="англійська"> Англійська</label>
+         <label><input type="checkbox" name="language" value="німецька"> Німецька</label>
+         <label><input type="checkbox" name="language" value="французька"> Французька</label>
+         <label><input type="checkbox" name="language" value="іспанська"> Іспанська</label>
+      </div>
+      <label for="wishes">Ваші побажання:</label>
+      <textarea id="wishes" name="wishes"></textarea>
+      <div class="buttons">
+         <input type="reset" value="Очистити форму">
+         <input type="submit" value="Надіслати анкету">
+      </div>
+   </form>
+</div>
+<script>
+   document.getElementById("myForm").addEventListener("submit", function(event) {
+      event.preventDefault(); 
+      document.getElementById("formBlock").innerHTML =
+         '<div class="message">Ваша форма прийнята до обробки. Дякуємо за увагу.</div>';
+      window.scrollTo({ top: 0, behavior: "smooth" });
+   });
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+body {
+  background-image: url('https://static.vecteezy.com/system/resources/previews/050/521/218/non_2x/white-wavy-abstract-business-background-white-and-grey-soft-subtle-background-flowing-dynamic-curvy-lines-for-websites-and-social-media-vector.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: 'Montserrat', sans-serif;
+  color: #281b1b;
+  margin-left: 5%;
+  margin-right: 5%;
+  text-align: justify;
+}
+p {
+  text-indent: 5%;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.6;
+}
+h1 {
+  text-align: center;
+  font-weight: bold;
+  color: #281b1b;
+  background-color: rgba(255,255,255,0.8);
+  padding: 15px;
+  border-radius: 10px;
+}
+h2 {
+  color: #950000;
+  border-bottom: 2px solid #950000;
+  padding-bottom: 5px;
+}
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 25px #281b1b;
+}
+a:link {
+  color: #281b1b;
+  text-decoration: none;
+}
+a:visited {
+  color: #281b1b;
+}
+a:hover {
+  color: #950000;
+  text-decoration: underline;
+}
+a:active {
+  color: #950000;
+}
+footer {
+  text-align: center;
+  margin-top: 40px;
+  background-color: rgba(255,255,255,0.8);
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 14px;
+}

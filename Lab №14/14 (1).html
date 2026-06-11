@@ -1,0 +1,151 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>14 (1)</title>
+<style>
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fdfaf4;
+  color: #556b2f;
+  line-height: 1.8;
+}
+h1 {
+  text-align: center;
+  font-size: 32pt;
+  font-weight: bold;
+  color: #556b2f;
+  margin: 40px 0 20px;
+  letter-spacing: 2px;
+  border-bottom: 3px solid #d35400;
+  display: inline-block;
+}
+h2.nano {
+  color: #d35400;
+  font-size: 22pt;
+  font-weight: bold;
+  background-color: rgba(211,84,0,0.15);
+  border-radius: 8px;
+  padding: 8px;
+}
+h2.keratin {
+  color: #6e2c00;
+  font-size: 22pt;
+  font-style: italic;
+  background-color: rgba(110,44,0,0.15);
+  border-radius: 8px;
+  padding: 8px;
+}
+h2.botox {
+  color: #556b2f;
+  font-size: 22pt;
+  font-weight: 600;
+  background-color: rgba(85,107,47,0.15);
+  border-radius: 8px;
+  padding: 8px;
+}
+p {
+  font-size: 14pt;
+  text-align: justify;
+  text-indent: 3%;
+  margin: 20px auto;
+  max-width: 900px;
+  color: #556b2f;
+}
+.nav {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.nav a {
+  color: #d35400;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+.nav a:hover {
+  color: #6e2c00;
+}
+.section {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: background-color 1s ease;
+}
+.section.highlight-orange {
+  background-color: rgba(211,84,0,0.1);
+}
+.section.highlight-olive {
+  background-color: rgba(85,107,47,0.2);
+}
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 40px 0;
+}
+.icon {
+  text-align: center;
+  color: #556b2f;
+  font-weight: bold;
+}
+.icon span {
+  display: block;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+</style>
+<script>
+function highlightSection(id) {
+  const section = document.getElementById(id);
+  if (id === "botox") {
+    section.classList.add("highlight-olive");
+    section.scrollIntoView({behavior: "smooth", block: "center"});
+    setTimeout(() => {
+      section.classList.remove("highlight-olive");
+    }, 1500);
+  } else {
+    section.classList.add("highlight-orange");
+    section.scrollIntoView({behavior: "smooth", block: "center"});
+    setTimeout(() => {
+      section.classList.remove("highlight-orange");
+    }, 1500);
+  }
+}
+</script>
+</head>
+<body>
+<h1>Гарячі процедури для волосся</h1>
+<div class="nav">
+  <a href="#nano" onclick="highlightSection('nano')">Нанопластика</a>
+  <a href="#keratin" onclick="highlightSection('keratin')">Кератин</a>
+  <a href="#botox" onclick="highlightSection('botox')">Ботокс</a>
+</div>
+<div class="section" id="nano">
+  <h2 class="nano">Нанопластика</h2>
+  <p>Нанопластика — сучасна процедура, яка глибоко відновлює волосся та робить його ідеально гладким. Завдяки натуральним компонентам і високій температурі структура волосся ущільнюється, зникає пухнастість, а результат тримається кілька місяців.</p>
+</div>
+<div class="section" id="keratin">
+  <h2 class="keratin">Кератин</h2>
+  <p>Кератинове вирівнювання насичує волосся білком кератином. Воно відновлює пошкоджені ділянки, робить волосся слухняним і блискучим. Після процедури волосся легше укладати, воно виглядає здоровим і доглянутим.</p>
+</div>
+<div class="section" id="botox">
+  <h2 class="botox">Ботокс</h2>
+  <p>Ботокс для волосся — інтенсивне живлення та відновлення. Процедура заповнює порожнини всередині волосини, повертає еластичність і блиск. Волосся стає м’яким, шовковистим і набуває здорового вигляду навіть після фарбування чи термічного впливу.</p>
+</div>
+<div class="icons">
+  <div class="icon">
+    <span>🛡️</span> Відновлення
+  </div>
+  <div class="icon">
+    <span>✨</span> Сяйво
+  </div>
+  <div class="icon">
+    <span>🌿</span> Гладкість
+  </div>
+</div>
+</body>
+</html>

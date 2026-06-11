@@ -1,0 +1,161 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студентське життя</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body style="background:#fdfdfd; font-family:'Segoe UI', sans-serif;">
+<nav class="navbar navbar-dark" style="background-color:#004080;">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="https://nupp.edu.ua/uploads/files/0/main/nupp_logo.webp" 
+           alt="Логотип університету" width="55" height="55" class="me-2">
+      <span style="color:#ffcc00; font-weight:600;">
+        Національний університет "Полтавська політехніка імені Юрія Кондратюка"
+      </span>
+    </a>
+    <button class="btn btn-warning fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+      aria-expanded="false" aria-controls="mainMenu">
+      Меню
+    </button>
+  </div>
+</nav>
+<div class="menu-divider"></div>
+<div class="collapse" id="mainMenu">
+  <div class="menu-bg p-3">
+    <ul class="nav flex-column text-center">
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="index.html">Головна</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="about.html">Про університет</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="news.html">Новини університету</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="students.html">Студентське життя</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="info.html">Офіційна інформація</a></li>
+      <li class="nav-item border-bottom"><a class="nav-link fw-semibold menu-link" href="institutes.html">Навчально‑наукові інститути та факультети</a></li>
+      <li class="nav-item"><a class="nav-link fw-semibold menu-link" href="contacts.html">Контакти</a></li>
+    </ul>
+  </div>
+</div>
+<section class="text-center text-white p-5" style="background: linear-gradient(135deg,#0066cc,#00cc99);">
+  <h1 class="fw-bold display-4 mb-3">Студентське життя</h1>
+  <div class="d-inline-block mb-3" style="height:4px; width:120px; background:#ffcc00;"></div>
+  <p class="lead">Гуртки, спорт, культура та волонтерство</p>
+</section>
+<main class="container my-5">
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/14.webp" class="card-img-top" alt="Гуртки та клуби">
+        <div class="card-body">
+          <h5 class="card-title text-primary">Гуртки та клуби</h5>
+          <p class="card-text">Наукові, творчі та технічні гуртки для розвитку талантів.</p>
+          <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#clubs">Детальніше</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/15.webp" class="card-img-top" alt="Спортивні секції">
+        <div class="card-body">
+          <h5 class="card-title text-success">Спорт</h5>
+          <p class="card-text">Футбол, баскетбол, легка атлетика та інші секції.</p>
+          <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#sports">Детальніше</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/16.jpg" class="card-img-top" alt="Культурні заходи">
+        <div class="card-body">
+          <h5 class="card-title text-danger">Культура та мистецтво</h5>
+          <p class="card-text">Концерти, виставки та фестивалі для студентів.</p>
+          <button class="btn btn-outline-danger" data-bs-toggle="modal" data-bs-target="#culture">Детальніше</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="card shadow-lg border-0 h-100">
+        <img src="images/17.jpg" class="card-img-top" alt="Волонтерські проєкти">
+        <div class="card-body">
+          <h5 class="card-title text-secondary">Волонтерство</h5>
+          <p class="card-text">Соціальні та екологічні проєкти студентів.</p>
+          <button class="btn btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#volunteering">Детальніше</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<div class="modal fade" id="clubs" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title">Гуртки та клуби</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/14.webp" class="img-fluid rounded mb-3" alt="Гуртки та клуби">
+        <p>Університет пропонує широкий вибір гуртків: наукові, технічні, літературні, музичні та театральні. Це чудова можливість для студентів розвивати свої таланти, знаходити однодумців та реалізовувати творчі ідеї.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="sports" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title">Спорт</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/15.webp" class="img-fluid rounded mb-3" alt="Спорт">
+        <p>Студенти мають можливість займатися у спортивних секціях: футбол, баскетбол, волейбол, легка атлетика, плавання та інші. Регулярно проводяться змагання та турніри, що сприяють розвитку командного духу та здорового способу життя.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="culture" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-danger text-white">
+        <h5 class="modal-title">Культура та мистецтво</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/16.jpg" class="img-fluid rounded mb-3" alt="Культура">
+        <p>Університет активно підтримує культурні ініціативи: мистецькі фестивалі, виставки картин, театральні постановки та музичні концерти. Це створює атмосферу натхнення та творчості серед студентів.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="volunteering" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header bg-secondary text-white">
+        <h5 class="modal-title">Волонтерство</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/17.jpg" class="img-fluid rounded mb-3" alt="Волонтерство">
+        <p>Студенти університету активно долучаються до волонтерських проєктів: допомога дитячим будинкам, екологічні акції, підтримка літніх людей. Це формує почуття відповідальності та громадянської свідомості.</p>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="bg-dark text-white text-center p-4 mt-5">
+  <p>&copy; 2026 Національний університет "Полтавська політехніка імені Юрія Кондратюка"</p>
+  <div class="social-icons mt-3">
+    <a href="https://www.facebook.com/poltava.polytechnic.edu" target="_blank" class="social-link me-3">
+      <i class="fab fa-facebook fa-2x"></i>
+    </a>
+    <a href="https://www.instagram.com/poltava_polytechnic/" target="_blank" class="social-link me-3">
+      <i class="fab fa-instagram fa-2x"></i>
+    </a>
+    <a href="https://www.youtube.com/channel/UCoNxvmDb-4fb1gjBZ1AEknA" target="_blank" class="social-link">
+      <i class="fab fa-youtube fa-2x"></i>
+    </a>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
